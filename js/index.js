@@ -1,10 +1,18 @@
-window.onscroll = function() {scrollFunction()};
+window.onscroll = function () {
+  scrollFunction();
+};
 
 function scrollFunction() {
+  const backToTopButton = document.getElementById("myBtn");
+
+  if (!backToTopButton) {
+    return;
+  }
+
   if (document.body.scrollTop > 200 || document.documentElement.scrollTop > 200) {
-    document.getElementById("myBtn").style.display = "block";
+    backToTopButton.style.display = "block";
   } else {
-    document.getElementById("myBtn").style.display = "none";
+    backToTopButton.style.display = "none";
   }
 }
 
